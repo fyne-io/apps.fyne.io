@@ -4,8 +4,8 @@ title: Fyne Apps Installer
 home: https://github.com/fyne-io/apps
 icon: https://github.com/fyne-io/apps/blob/master/Icon.png?raw=true
 screenshots:
-- url: https://github.com/fyne-io/apps/raw/master/img/featured.png
 - url: https://github.com/fyne-io/apps/raw/master/img/screenshot.png
+- url: https://github.com/fyne-io/apps/raw/master/img/detail.png
 
 date:      2020-12-22 22:02:00+0000
 updated:   2024-10-05 11:18:00+1000
