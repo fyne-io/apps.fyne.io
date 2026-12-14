@@ -4,10 +4,10 @@ requires: linux,freebsd
 
 title: Tyde
 home: https://github.com/fyshos/tyde
-icon: https://github.com/fyshos/tyde/blob/master/theme/icons/fyne.png?raw=true
+icon: https://github.com/fyshos/tyde/blob/master/theme/assets/icon.png?raw=true
 screenshots:
-- url: https://github.com/fyshos/tyde/raw/develop/desktop-dark-current.png
-- url: https://github.com/fyshos/tyde/raw/develop/desktop-light-current.png
+- url: https://fyshos.com/img/desktop-dark-current.png
+- url: https://fyshos.com/img/desktop-light-current.png
 
 date:      2021-07-08 08:50:00+0000
 excerpt:   A full desktop environment for Linux/Unix using Fyne
