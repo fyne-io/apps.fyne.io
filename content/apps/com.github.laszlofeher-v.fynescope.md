@@ -11,7 +11,7 @@ screenshots:
 
 date:      2026-08-13 20:59:34
 excerpt:   A prototype graphical user interface and control Linux application for PicoScope 2000A Series PC Oscilloscopes
-category:  utility
+category:  science
 developer: László, Fehér
 
 git: https://github.com/laszlofeher-v/fynescope

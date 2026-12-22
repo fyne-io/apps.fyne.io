@@ -10,7 +10,7 @@ screenshots:
 
 date:      2019-03-14 18:22:50+0000
 excerpt:   A viewer for Gerber RS274X files (for PCBs)
-category:  scientific
+category:  science
 developer: Glenn Lewis
 
 git: https://github.com/gmlewis/go-gerber.git

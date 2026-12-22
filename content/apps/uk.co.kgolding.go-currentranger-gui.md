@@ -10,7 +10,7 @@ screenshots:
 
 date:      2026-09-06 16:50:45
 excerpt:   Real-time current monitoring GUI for the LowPowerLab CurrentRanger USB precision current meter.
-category:  utility
+category:  science
 developer: Kevin Golding
 
 git: https://github.com/kgolding/go-currentranger-gui

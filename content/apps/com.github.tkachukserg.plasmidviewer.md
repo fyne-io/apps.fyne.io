@@ -13,7 +13,7 @@ screenshots:
 
 date:      2026-12-18 12:46:48
 excerpt:   PlasmidViewer is a native viewer for plasmids and linear DNA maps
-category:  medical
+category:  science
 developer: Sergey Tkachuk
 
 git: https://github.com/TkachukSerg/PlasmidViewer_3/

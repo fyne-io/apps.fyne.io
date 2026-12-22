@@ -13,7 +13,7 @@ screenshots:
 
 date:      2026-12-18 21:59:08
 excerpt:   Lab Plasmids is a desktop application for keeping a laboratory&#39;s plasmid collection
-category:  medical
+category:  science
 developer: Sergey Tkachuk
 
 git: https://github.com/TkachukSerg/LabPlasmids

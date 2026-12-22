@@ -2,13 +2,13 @@
 appid: net.synfin.AlpacaScope
 title: AlpacaScope
 home: https://synfin.net
-icon: https://raw.githubusercontent.com/synfinatic/alpacascope/main/gui/Icon.png
+icon: https://raw.githubusercontent.com/synfinatic/alpacascope/main/cmd/alpacascope-gui/Icon.png
 screenshots:
 - url: https://user-images.githubusercontent.com/1075352/126884700-13caa5e7-fca7-4fc2-8c1e-33dad1ca353d.png
 
 date:      2021-07-25 04:17:00+0000
 excerpt:   AlpacaScope
-category:  utility
+category:  science
 developer: Aaron Turner
 
 git: https://github.com/synfinatic/alpacascope.git

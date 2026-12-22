@@ -34,7 +34,7 @@
         <svg class="w-5 h-5 ml-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
       </div>
       <nav class="filter-dropdown-list">
-        {{- $categories := slice "development" "education" "entertainment" "finance" "games" "graphics" "medical" "productivity" "sport" "system" "utility" -}}
+        {{- $categories := slice "development" "education" "entertainment" "finance" "games" "graphics" "medical" "productivity" "science" "sport" "system" "utility" -}}
         {{- range $categories -}}
           {{- $catApps := where $enabledApps ".Params.category" . -}}
           <a class="filter-dropdown-link" href="/category/{{ . }}">{{ . | title }} ({{ len $catApps }})</a>
