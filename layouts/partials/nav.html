@@ -29,7 +29,7 @@
     <a href="/all.html" class="filter-tab {{ if eq $currentTitle "All Apps" }}filter-tab-active{{ end }}">All ({{ len $enabledApps }})</a>
 
     <div class="filter-dropdown">
-      <div class="filter-tab {{ if $currentCategory }}filter-tab-active{{ end }}">
+      <div class="filter-tab filter-dropdown-toggle {{ if $currentCategory }}filter-tab-active{{ end }}" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">
         <span>{{ if $currentCategory }}{{ $currentCategory | title }}{{ else }}Categories{{ end }}</span>
         <svg class="w-5 h-5 ml-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
       </div>
@@ -43,7 +43,7 @@
     </div>
 
     <div class="filter-dropdown">
-      <div class="filter-tab {{ if $currentStore }}filter-tab-active{{ end }}">
+      <div class="filter-tab filter-dropdown-toggle {{ if $currentStore }}filter-tab-active{{ end }}" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">
         <span>{{ if $currentStore }}{{ $currentStore }}{{ else }}App Stores{{ end }}</span>
         <svg class="w-5 h-5 ml-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
       </div>
@@ -60,3 +60,36 @@
     </div>
   </div>
 </div>
+
+<script>
+(function () {
+  var dropdowns = document.querySelectorAll('.filter-dropdown');
+  function close(except) {
+    dropdowns.forEach(function (d) {
+      if (d === except) return;
+      d.classList.remove('filter-dropdown-open');
+      d.querySelector('.filter-dropdown-toggle').setAttribute('aria-expanded', 'false');
+    });
+  }
+  dropdowns.forEach(function (d) {
+    var toggle = d.querySelector('.filter-dropdown-toggle');
+    function flip() {
+      close(d);
+      var open = d.classList.toggle('filter-dropdown-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    toggle.addEventListener('click', flip);
+    toggle.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        flip();
+      } else if (e.key === 'Escape') {
+        close();
+      }
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.filter-dropdown')) close();
+  });
+})();
+</script>

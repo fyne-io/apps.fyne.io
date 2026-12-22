@@ -135,8 +135,19 @@ html:not(.dark) .dev-block .text-neutral-400, html:not(.dark) .about-block .text
   background-color: rgb(var(--color-neutral-800));
   color: rgb(var(--color-neutral-300));
 }
-.filter-dropdown:hover .filter-dropdown-list {
+.filter-dropdown-toggle {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.filter-dropdown-open .filter-dropdown-list {
   display: block;
+}
+/* Only open on hover where a real pointer exists, touch devices use tap */
+@media (hover: hover) {
+  .filter-dropdown:hover .filter-dropdown-list {
+    display: block;
+  }
 }
 .filter-dropdown-link {
   display: block;
